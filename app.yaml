@@ -1,0 +1,20 @@
+id: cam
+name: cam
+version: 1.1.0
+author: momow
+icon: app.png
+desc: MaixCAM puzzle detection and geometric solver
+files:
+  - config.py
+  - divider_detector.py
+  - geometry.py
+  - main.py
+  - models.py
+  - paper_detector.py
+  - piece_detector.py
+  - placement_verifier.py
+  - puzzle_solver.py
+  - README.md
+  - shape_features.py
+  - test_solver.py
+  - visualizer.py
